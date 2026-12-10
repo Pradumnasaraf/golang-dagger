@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Call Dagger Function to build and test
         uses: dagger/dagger-for-github@8.0.0
         with:
