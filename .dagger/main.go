@@ -32,7 +32,7 @@ func (m *GolangDagger) BuildAndTest(ctx context.Context, source *dagger.Director
 // Returns a container that sets up the base environment for the Go application
 func (m *GolangDagger) BaseEnv(source *dagger.Directory) *dagger.Container {
 	return dag.Container().
-		From("golang:1.24.3-alpine3.21").
+		From("golang:1.25.14-alpine3.24").
 		WithMountedDirectory("/src", source).
 		WithWorkdir("/src").
 		WithExec([]string{"go", "get", "-v", "./..."})
